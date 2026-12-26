@@ -1,3 +1,67 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Grounding DINO: Find Any Object in an Image From a Text Prompt
+
+**IDEA Research's open-set object detector: type what you look for and get boxes around it. SECourses offers it with SAM 2.1 as a detection engine in its image processing app.**
+
+<a href="https://www.patreon.com/posts/120352012"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Ultimate Image Processing App: 1-Click Batch Cropping, SAM 3.1 Masking"></a>
+<a href="https://furkangozukara.com/apps/ultimate-image-processing-app-1-click-batch-cropping-sam-3-1-masking/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=Fbuyu35TkE4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Ultimate Image Processing App: 1-Click Batch Cropping, SAM 3.1 Masking](https://www.patreon.com/posts/120352012)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [IDEA-Research/GroundingDINO](https://github.com/IDEA-Research/GroundingDINO)
+
+Grounding DINO finds objects by their description. You write "a dog" or "red car", and the model returns boxes for them, without training on those classes. It is the work of IDEA Research; this repository is the copy that SECourses uploaded in October 2025.
+
+In the SECourses Ultimate Image Processing app, Grounding DINO together with SAM 2.1 is one of three detection engines, beside SAM 3.1 and YOLO. The app uses them to crop, mask and frame the subject in whole folders of training photos.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=Fbuyu35TkE4"><img src="https://img.youtube.com/vi/Fbuyu35TkE4/maxresdefault.jpg" width="100%" alt="Stop Training Stable Diffusion on Raw Images: Auto Subject Crop and Face Focus Scripts (2023)"></a><br><a href="https://www.youtube.com/watch?v=Fbuyu35TkE4"><b>Stop Training Stable Diffusion on Raw Images: Auto Subject Crop and Face Focus Scripts (2023)</b></a><br><a href="https://furkangozukara.com/videos/stop-training-stable-diffusion-on-raw-images-auto-subject-crop-and/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=QTYX0tgA5ho"><img src="https://img.youtube.com/vi/QTYX0tgA5ho/maxresdefault.jpg" width="100%" alt="Auto-Crop Thousands of Training Photos Around the Person: Stable Diffusion DreamBooth &amp; LoRA (2023)"></a><br><a href="https://www.youtube.com/watch?v=QTYX0tgA5ho"><b>Auto-Crop Thousands of Training Photos Around the Person: Stable Diffusion DreamBooth &amp; LoRA (2023)</b></a><br><a href="https://furkangozukara.com/videos/human-cropping-script-4k-resolution-class-reg-images-for-stable/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Ultimate Image Processing App: 1-Click Batch Cropping, SAM 3.1 Masking](https://furkangozukara.com/apps/ultimate-image-processing-app-1-click-batch-cropping-sam-3-1-masking/): Ultimate Image Processing Premium turns raw photo folders into training-ready datasets with nine tools, from SAM 3.1 cropping to duplicate removal.
+- [Captioning, Dataset and Image Processing Tools](https://furkangozukara.com/topics/dataset-tools/): Prepare training data and process images: JoyCaption and Qwen VL captioners, caption editor, batch cropping and resizing, similarity sorting, duplicate finder and class image datasets.
+- [Image Captioning for LoRA Training: Qwen3-VL vs JoyCaption](https://furkangozukara.com/guides/image-captioning-for-lora-training/): When a trigger word beat captions in our trainings, a CPU-tested free batch captioner, Qwen3-VL vs JoyCaption captions side by side, and Ideogram 4 JSON.
+- [Remove Background With AI Locally for Free: Photos and Video](https://furkangozukara.com/guides/remove-background-ai-locally-birefnet/): Free offline background removal with BiRefNet on your own GPU or CPU, tested on Windows: steps for photos, folders and video, which model, VRAM and speed.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate Image Captioner Pro: Qwen3 VL & JoyCaption JSON Captioning](https://www.patreon.com/posts/162527725)**: Ultimate Image Captioner Pro writes JSON and text captions with Qwen3 VL 8B Instruct and Joy Caption models for Ideogram 4 JSON prompting and training. ([guide](https://furkangozukara.com/apps/ultimate-image-captioner-pro-qwen3-vl-joycaption-json-captioning/))
+- **[Musubi Tuner App: 1-Click LoRA & Fine-Tune Training With 435 Presets](https://www.patreon.com/posts/137551634)**: SECourses Musubi Tuner trains LoRAs and full fine-tunes of Qwen Image, Wan 2.2, FLUX 2, Z Image and LTX 2.3 on Windows or cloud GPUs with 435 ready presets. ([guide](https://furkangozukara.com/apps/musubi-tuner-app-1-click-lora-fine-tune-training-with-435-presets/))
+
+## ❓ Questions and answers
+
+**Where can I use Grounding DINO in an app?**
+
+The [Ultimate Image Processing app on Patreon](https://www.patreon.com/posts/120352012) has it as a detection engine, with installers for Windows, RunPod, SimplePod and Massed Compute.
+
+**What is the difference between Grounding DINO and SAM?**
+
+Grounding DINO turns words into boxes around objects. SAM 2.1 turns such a box into an exact mask, so the two work well together.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 <div align="center">
   <img src="./.asset/grounding_dino_logo.png" width="30%">
 </div>
